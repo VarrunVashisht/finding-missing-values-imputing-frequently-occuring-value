@@ -87,7 +87,7 @@ The dataset is loaded directly from a remote URL.
 - Assess whether missing data is random or concentrated
 
 ### 4️⃣ Column-Specific Analysis
-- Focus on individual columns (e.g., Employment)
+- Focus on individual columns (e.g., RemoteWork)
 - Measure how many responses are missing
 
 ### 5️⃣ Imputation Strategy
